@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261129-003",
+  "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-11-29T16:43:29.635520+00:00",
+  "collected_at": "2026-11-29T16:43:29.635520+00:00",
+  "summary": "该新闻描述了一位租客因房东的 AI 助手错误告知其可以延迟支付租金而遭到驱逐的事件，凸显了 AI 助手在关键决策场景中的可靠性与责任归属问题。核心价值在于警示 AI 系统在涉及法律或财务后果的交互中需要更严格的验证与安全机制。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-29T16:44:21.708619+00:00"
+}
