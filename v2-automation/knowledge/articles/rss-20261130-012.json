@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-012",
+  "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35247",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:49:50.411488+00:00",
+  "collected_at": "2026-11-30T20:49:50.411488+00:00",
+  "summary": "该论文提出使用本地语言模型结合检测器决策，以通俗语言解释流程、仪器和数据路径中的原因，提升可解释性。其价值在于降低对复杂系统的理解门槛，增强决策透明度，适用于需要本地化解释的场景。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T20:50:43.105451+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-010",
+  "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35187",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:49:50.411480+00:00",
+  "collected_at": "2026-11-30T20:49:50.411480+00:00",
+  "summary": "该论文以案例研究方式系统考察大语言模型作为评判者（LLM-as-a-Judge）的可行性与可靠性，分析其在自动评估任务中的表现、偏差与局限。研究为构建更可信的模型评估与对齐流程提供了实证参考，对依赖 LLM 进行自动化评测的团队具有实践价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T20:50:43.105446+00:00"
+}

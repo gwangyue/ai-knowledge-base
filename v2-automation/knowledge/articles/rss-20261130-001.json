@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-001",
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://weights-as-code.pages.dev/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-11-30T20:49:50.156686+00:00",
+  "collected_at": "2026-11-30T20:49:50.156686+00:00",
+  "summary": "该项目展示了让 Gemini 4 以代码形式直接生成 LLM 初始权重，而非依赖传统随机初始化或预训练流程，探索了用大模型合成模型参数的新思路。其价值在于验证了 LLM 生成可运行权重的可行性，为模型初始化、参数合成与自动化模型构建提供了实验性参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T20:50:43.105408+00:00"
+}

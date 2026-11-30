@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-006",
+  "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35156",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:49:50.411462+00:00",
+  "collected_at": "2026-11-30T20:49:50.411462+00:00",
+  "summary": "该论文对 TreeOPSD 方法在 Qwen3-4B 模型上进行了预注册复现研究，旨在验证该方法的有效性和可重复性。核心价值在于通过严格的预注册实验设计提升 AI 研究的可复现性，为 TreeOPSD 的可靠性提供实证支持。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T20:50:43.105432+00:00"
+}

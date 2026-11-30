@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-013",
+  "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35273",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:49:50.411491+00:00",
+  "collected_at": "2026-11-30T20:49:50.411491+00:00",
+  "summary": "该论文探讨了大型语言模型（LLM）中创造力与幻觉现象共享的底层机制，揭示了二者在生成新颖或非常规内容时的共同计算基础。这一发现有助于理解LLM生成行为的本质，并为区分有益创造与有害幻觉、改进模型可靠性提供了理论依据。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-11-30T20:50:43.105454+00:00"
+}

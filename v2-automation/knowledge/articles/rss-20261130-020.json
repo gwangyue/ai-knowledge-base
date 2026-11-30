@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261130-020",
+  "title": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35442",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:49:50.411518+00:00",
+  "collected_at": "2026-11-30T20:49:50.411518+00:00",
+  "summary": "该论文探讨了在忆阻器神经硬件中利用噪声实现事件域计算的方法，通过将噪声作为计算资源来提升能效和鲁棒性。其核心价值在于为神经形态硬件设计提供了一种新颖的噪声利用范式，有望推动低功耗边缘智能的发展。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-11-30T20:50:43.105474+00:00"
+}
