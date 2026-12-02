@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261202-013",
+  "title": "TesseraKV: KV Paging via Co-retrieval",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38220",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:24:17.268520+00:00",
+  "collected_at": "2026-12-02T05:24:17.268520+00:00",
+  "summary": "TesseraKV 提出了一种基于协同检索的 KV 缓存分页机制，用于优化大语言模型推理中的内存管理。该方法通过识别并复用跨请求的相似 KV 块，减少重复计算和内存占用，从而提升长上下文场景下的推理效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-02T05:25:06.049694+00:00"
+}

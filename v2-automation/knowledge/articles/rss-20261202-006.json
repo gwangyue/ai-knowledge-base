@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-006",
+  "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38105",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:24:17.268497+00:00",
+  "collected_at": "2026-12-02T05:24:17.268497+00:00",
+  "summary": "该论文研究 Plackett-Luce 监督下的排序学习，超越传统组大小视角，从谱几何角度分析模型学习到的表示结构。其价值在于揭示排序监督如何塑造嵌入空间的几何性质，为理解排序模型和设计更好的训练目标提供理论依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-02T05:25:06.049677+00:00"
+}

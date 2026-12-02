@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-015",
+  "title": "Similar patients make language models predict death less often, not better",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38231",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:24:17.268527+00:00",
+  "collected_at": "2026-12-02T05:24:17.268527+00:00",
+  "summary": "该论文探讨了在医疗预测任务中，使用相似患者信息作为上下文对语言模型预测死亡的影响。研究发现，提供相似患者案例会使模型减少死亡预测的频率，但并未提高预测准确性，揭示了上下文示例可能引入偏差而非改善性能。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-02T05:25:06.049700+00:00"
+}

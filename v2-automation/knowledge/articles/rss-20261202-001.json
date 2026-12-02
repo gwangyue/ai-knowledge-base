@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-001",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.crowdgpt.net/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-02T05:24:16.905650+00:00",
+  "collected_at": "2026-12-02T05:24:16.905650+00:00",
+  "summary": "CrowdGPT 提出了一种通过众包方式协作训练 AI 模型的方法，利用群体智慧与分布式数据收集来改进模型性能。该工作展示了协作训练在提升模型泛化能力和降低训练成本方面的潜力，为开放、民主化的 AI 开发提供了新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-02T05:25:06.049648+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-005",
+  "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38092",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:24:17.268491+00:00",
+  "collected_at": "2026-12-02T05:24:17.268491+00:00",
+  "summary": "该论文研究如何监控不可信的AI网络攻击代理，在真实漏洞复现任务上评估控制机制的有效性。核心价值在于提出针对自主攻击代理的安全监控框架，为AI安全部署提供实证依据。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-02T05:25:06.049674+00:00"
+}

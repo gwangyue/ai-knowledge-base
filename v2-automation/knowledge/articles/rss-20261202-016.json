@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261202-016",
+  "title": "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38242",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:24:17.268530+00:00",
+  "collected_at": "2026-12-02T05:24:17.268530+00:00",
+  "summary": "该论文提出 LookAheadOPD，一种面向智能体任务的进度引导在线策略蒸馏方法，通过利用任务进度信号指导蒸馏过程，提升智能体在复杂多步任务中的学习效率与表现。其核心价值在于将在线策略蒸馏与进度感知机制结合，为智能体训练提供更有效的知识迁移方案。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-02T05:25:06.049702+00:00"
+}

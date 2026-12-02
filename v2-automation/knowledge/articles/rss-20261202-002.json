@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-002",
+  "title": "A Visual Guide to Agent Harnesses",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-02T05:24:16.905676+00:00",
+  "collected_at": "2026-12-02T05:24:16.905676+00:00",
+  "summary": "该文章以视觉化方式解析了 AI Agent 的 Harness 架构，展示了如何通过模块化组件（如工具调用、记忆、规划等）构建和协调智能体系统。其价值在于用直观图表降低了多智能体与工具使用等复杂概念的理解门槛，适合作为工程实践参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-02T05:25:06.049668+00:00"
+}

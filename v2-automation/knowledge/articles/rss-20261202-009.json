@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261202-009",
+  "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38183",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:24:17.268507+00:00",
+  "collected_at": "2026-12-02T05:24:17.268507+00:00",
+  "summary": "该论文通过受控试点研究重新审视了 Agentic Text-to-SQL 中的任务分解策略，系统比较了不同分解方式对智能体在自然语言转 SQL 任务上表现的影响。研究为理解分解机制在 LLM 智能体流程中的作用提供了实证依据，对优化 Text-to-SQL 系统的设计与评估具有参考价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-02T05:25:06.049683+00:00"
+}
