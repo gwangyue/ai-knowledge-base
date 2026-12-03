@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-014",
+  "title": "Too Many Digits? A Test of False Precision in Language-Model Calculations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02818",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218043+00:00",
+  "collected_at": "2026-12-03T09:49:16.218043+00:00",
+  "summary": "该论文测试了语言模型在数值计算中输出过多数字（虚假精度）的现象，评估了模型对计算结果的精度判断能力。研究发现模型常给出超出实际精度的数字，揭示了其在数值推理中的系统性偏差，对提升LLM计算可靠性有参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879229+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261203-010",
+  "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02743",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218025+00:00",
+  "collected_at": "2026-12-03T09:49:16.218025+00:00",
+  "summary": "该论文提出 HELIOS，一种生成式多模态插补方法，用于在聚变等离子体数据中保留湍流不稳定性特征。其核心价值在于通过生成模型填补缺失数据，同时保持对等离子体不稳定性诊断至关重要的物理特征，为聚变能源研究提供更可靠的数据分析工具。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879213+00:00"
+}

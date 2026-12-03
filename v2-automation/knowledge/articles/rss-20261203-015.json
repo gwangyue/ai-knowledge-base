@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261203-015",
+  "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02822",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218047+00:00",
+  "collected_at": "2026-12-03T09:49:16.218047+00:00",
+  "summary": "该论文提出Teacher Replay方法，用于审计蒸馏语言模型是否使用了特定提示进行训练，通过重放教师模型输出实现可验证的提示使用检测。其价值在于为模型蒸馏中的知识产权保护和合规性审计提供了有效技术手段。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879232+00:00"
+}

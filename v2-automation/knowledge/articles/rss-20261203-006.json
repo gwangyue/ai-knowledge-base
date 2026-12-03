@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-006",
+  "title": "Detecting Abliteration as a Projection of the Base Weights",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02704",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218005+00:00",
+  "collected_at": "2026-12-03T09:49:16.218005+00:00",
+  "summary": "该论文提出了一种检测大语言模型“消融”（abliteration）的新方法，通过将消融后的权重投影到基础权重上来识别模型是否被修改以移除拒绝行为。该方法为模型安全审计和合规性验证提供了有效的技术手段，有助于防范恶意微调带来的安全风险。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879201+00:00"
+}

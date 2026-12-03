@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-001",
+  "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02471",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.217937+00:00",
+  "collected_at": "2026-12-03T09:49:16.217937+00:00",
+  "summary": "该论文研究了语言模型在Lean 4定理证明中面对错误报告时的初始决策与最终证明表现，揭示了模型对虚假信息的敏感性和自我纠正能力。其价值在于为形式化数学推理中的模型可靠性评估提供了新视角，并指出了提升鲁棒性的方向。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879166+00:00"
+}

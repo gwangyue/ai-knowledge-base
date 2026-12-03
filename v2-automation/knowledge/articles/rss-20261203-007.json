@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-007",
+  "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02712",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218010+00:00",
+  "collected_at": "2026-12-03T09:49:16.218010+00:00",
+  "summary": "该论文探讨将语言作为多模态表示学习中的一等公民，即语言不仅是模态之一，还作为核心表示和推理媒介，统一对齐视觉、音频等模态。其价值在于提出语言中心的多模态学习框架，有望提升跨模态理解与生成的语义一致性，并推动可解释的多模态推理。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "audio",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879204+00:00"
+}

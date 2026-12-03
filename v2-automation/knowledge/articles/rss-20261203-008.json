@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-008",
+  "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02720",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218017+00:00",
+  "collected_at": "2026-12-03T09:49:16.218017+00:00",
+  "summary": "该论文提出了一种基于特权自蒸馏（Privileged Self-Distillation）的方法，让视觉-语言-动作模型（VLA）从自身失败案例中学习，以提升自动驾驶场景下的决策鲁棒性。核心价值在于无需额外专家标注即可利用失败经验进行自我改进，为VLA模型在自动驾驶中的训练提供了高效的自监督优化思路。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "fine-tuning",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879207+00:00"
+}

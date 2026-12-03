@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-017",
+  "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02850",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218055+00:00",
+  "collected_at": "2026-12-03T09:49:16.218055+00:00",
+  "summary": "该工作发布了 Nemotron 3.5 Embed 和 Rerank 系列开放模型，旨在为多模态和多语言检索任务提供最先进的嵌入与重排序能力。其核心价值在于开源可用的高性能检索组件，可直接用于 RAG 等下游应用，降低构建跨语言、跨模态检索系统的门槛。",
+  "score": 8,
+  "tags": [
+    "rag",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879237+00:00"
+}

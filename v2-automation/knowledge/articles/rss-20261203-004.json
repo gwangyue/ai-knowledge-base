@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-004",
+  "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02543",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.217991+00:00",
+  "collected_at": "2026-12-03T09:49:16.217991+00:00",
+  "summary": "该论文指出仅用答案准确率评估奥数数学基准会因猜测而高估模型能力，提出反猜测验证差距协议（Anti-Guessing Verification-Gap Protocol），通过对比答案与验证过程的差距来识别猜测行为，从而更可靠地评估模型的真实推理能力。这项工作对提升数学推理评测的可信度具有重要价值。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879194+00:00"
+}

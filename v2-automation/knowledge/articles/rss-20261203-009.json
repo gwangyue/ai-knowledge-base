@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261203-009",
+  "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02741",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218021+00:00",
+  "collected_at": "2026-12-03T09:49:16.218021+00:00",
+  "summary": "该论文提出 CogArch，一个受人类认知启发的自改进语言模型团队架构，通过实证研究分析多智能体系统中各仿生组件的贡献与作用。研究为多智能体 LLM 系统的设计提供了组件级消融实验依据，有助于理解自改进团队中各模块的实际价值。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879210+00:00"
+}

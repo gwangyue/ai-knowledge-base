@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261203-020",
+  "title": "Layer duplication and redundancy in Bielik models on Polish benchmarks: 4.5B, 7B and 11B",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02900",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218068+00:00",
+  "collected_at": "2026-12-03T09:49:16.218068+00:00",
+  "summary": "该论文分析了波兰语大语言模型Bielik（4.5B、7B和11B参数版本）在波兰语基准测试中的层重复与冗余现象，通过识别和移除冗余层来优化模型效率。研究发现这些模型存在显著的层冗余，为模型压缩和高效部署提供了实证依据，对多语言LLM的架构优化具有参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879245+00:00"
+}

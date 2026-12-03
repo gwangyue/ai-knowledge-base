@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261203-019",
+  "title": "Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02860",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218064+00:00",
+  "collected_at": "2026-12-03T09:49:16.218064+00:00",
+  "summary": "该论文探讨了AI在科学发现前沿中超越植入式设备的负担问题，分析了AI技术如何帮助研究人员应对科学前沿的挑战。核心价值在于提出了AI在科学探索中的角色与局限性，并讨论了相关技术负担。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879242+00:00"
+}

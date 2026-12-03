@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-005",
+  "title": "Multimodal AI Detection In Two Words",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02621",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.218000+00:00",
+  "collected_at": "2026-12-03T09:49:16.218000+00:00",
+  "summary": "该论文提出了一种仅用两个词即可实现多模态AI检测的方法，通过极简的文本提示或特征表示来区分AI生成的多模态内容与真实内容。其核心价值在于大幅降低了检测成本与复杂度，为多模态内容真实性验证提供了一种高效、轻量的新思路。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879197+00:00"
+}

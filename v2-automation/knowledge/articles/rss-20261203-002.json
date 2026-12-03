@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261203-002",
+  "title": "A possible path towards intelligence",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02533",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:49:16.217980+00:00",
+  "collected_at": "2026-12-03T09:49:16.217980+00:00",
+  "summary": "该论文探讨了通向智能的可能路径，可能涉及对智能本质的理论框架或计算模型的构建。其价值在于为通用人工智能的发展提供概念性方向或方法论启示。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T09:50:01.879186+00:00"
+}
