@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261204-001",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-04T16:39:08.330296+00:00",
+  "collected_at": "2026-12-04T16:39:08.330296+00:00",
+  "summary": "该内容描述了Google Cloud Platform（GCP）的AI异常检测告警系统在20分钟窗口内触发，但实际延迟10小时才发出通知，导致用户产生7.6万美元账单并被催收。核心价值在于揭示云服务商AI监控告警的可靠性缺陷和成本风险，提醒开发者关注告警延迟与计费陷阱。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062436+00:00"
+}

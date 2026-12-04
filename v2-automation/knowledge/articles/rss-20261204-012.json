@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261204-012",
+  "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04571",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:39:08.786150+00:00",
+  "collected_at": "2026-12-04T16:39:08.786150+00:00",
+  "summary": "该论文提出TURF方法，用于量化工具交互型LLM智能体的不确定性，通过将不确定性估计与最终任务结果（outcome）对齐，提升智能体在复杂工具使用场景下的可靠性。其核心价值在于为LLM智能体的决策提供更准确的置信度评估，有助于部署中的风险控制和性能优化。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062495+00:00"
+}

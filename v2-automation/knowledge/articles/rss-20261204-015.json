@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261204-015",
+  "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04593",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:39:08.786162+00:00",
+  "collected_at": "2026-12-04T16:39:08.786162+00:00",
+  "summary": "该论文探讨了学术交流中如何利用世界模型（World Models）将隐性知识显性化，以提升知识传播与协作的效率。核心价值在于提出了一种基于世界模型的新框架，有望改进学术出版与知识管理中的信息表达与共享方式。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062503+00:00"
+}

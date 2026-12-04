@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261204-011",
+  "title": "Intelligence as a Resource",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04545",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:39:08.786147+00:00",
+  "collected_at": "2026-12-04T16:39:08.786147+00:00",
+  "summary": "该论文将智能视为一种可分配的资源，探讨了在AI系统中如何高效地分配和利用智能资源，为多智能体协作和资源受限场景下的决策提供了理论框架。其核心价值在于提出了智能资源化的新视角，有助于优化AI系统的整体效能。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062491+00:00"
+}

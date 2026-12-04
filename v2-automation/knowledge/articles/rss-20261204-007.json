@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261204-007",
+  "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04441",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:39:08.786129+00:00",
+  "collected_at": "2026-12-04T16:39:08.786129+00:00",
+  "summary": "本文介绍了 SKILLTIDE，一种用于管理腾讯机器学习平台 Agent 的方法，通过不断演进的技能来提升 Agent 的能力。该工作展示了如何动态更新和组合技能以应对复杂任务，为 Agent 的持续学习和部署提供了实用框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062477+00:00"
+}

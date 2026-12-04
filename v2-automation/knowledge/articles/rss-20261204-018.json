@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261204-018",
+  "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04639",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:39:08.786174+00:00",
+  "collected_at": "2026-12-04T16:39:08.786174+00:00",
+  "summary": "该论文通过案例研究展示了如何利用GenAI工作台进行智能体驱动的航空航天工程设计，探索了LLM智能体在复杂工程任务中的工具使用与推理能力。其价值在于验证了生成式AI在专业工程领域的应用潜力，并为智能体工作流设计提供了实践参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062511+00:00"
+}

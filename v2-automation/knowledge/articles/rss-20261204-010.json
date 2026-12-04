@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261204-010",
+  "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04538",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:39:08.786143+00:00",
+  "collected_at": "2026-12-04T16:39:08.786143+00:00",
+  "summary": "BankGateBench 是一个基于监管要求的基准测试，用于评估银行智能体在需要人工升级时的表现。该基准填补了金融领域智能体安全评估的空白，为银行部署合规的 AI 代理提供了标准化测试工具。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062485+00:00"
+}

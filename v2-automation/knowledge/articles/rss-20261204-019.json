@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261204-019",
+  "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04688",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:39:08.786178+00:00",
+  "collected_at": "2026-12-04T16:39:08.786178+00:00",
+  "summary": "该论文提出 Paper2Frame，一种基于框架条件的论文到代码生成方法，利用编码智能体将学术论文中的方法描述自动转化为可执行代码。其核心价值在于通过框架引导和智能体协作提升代码生成的准确性与结构化程度，降低从论文复现实现的成本。",
+  "score": 7,
+  "tags": [
+    "code-generation",
+    "agent",
+    "llm",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062514+00:00"
+}

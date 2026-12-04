@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261204-003",
+  "title": "A fictional, and simplified, account of an AI-enabled attack",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://ai-killchain.airwars.org",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-04T16:39:08.330331+00:00",
+  "collected_at": "2026-12-04T16:39:08.330331+00:00",
+  "summary": "该内容以虚构且简化的方式讲述了一次由 AI 驱动的攻击场景，展示了攻击者如何利用 AI 能力实施网络攻击。其价值在于帮助读者直观理解 AI 安全风险与攻防思路，适合作为安全意识与威胁建模的入门材料。",
+  "score": 6,
+  "tags": [
+    "security",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:39:50.062464+00:00"
+}
