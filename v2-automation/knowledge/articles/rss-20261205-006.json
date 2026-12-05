@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261205-006",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/qwen4",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:48:58.169091+00:00",
+  "collected_at": "2026-12-05T16:48:58.169091+00:00",
+  "summary": "该内容介绍 Qwen 4 模型，强调其前沿智能能力并支持端侧（on-device）部署，兼顾高性能与本地化运行。核心价值在于将先进大模型能力下放到设备端，降低对云端的依赖，提升隐私与响应速度。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:49:38.200280+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-008",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:48:58.169103+00:00",
+  "collected_at": "2026-12-05T16:48:58.169103+00:00",
+  "summary": "VisionPsy2 探索了参数量低于 10 亿的视觉语言模型（VLM）在设备端部署的可行性，通过架构与训练优化在极小规模下保持多模态理解能力。该工作为资源受限场景下的实时视觉-语言应用提供了高效解决方案，推动了边缘 AI 的实用化。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:49:38.200287+00:00"
+}

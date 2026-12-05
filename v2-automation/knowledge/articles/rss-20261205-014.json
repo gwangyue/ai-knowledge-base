@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-014",
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/nvidia/autofa",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:48:58.169133+00:00",
+  "collected_at": "2026-12-05T16:48:58.169133+00:00",
+  "summary": "AutoFA 提出了一种面向目标的人工智能改进框架，通过自动化反馈与优化机制，帮助模型在特定任务上实现针对性提升。该工作展示了如何系统化地利用反馈信号来迭代改进 AI 系统，为模型调优和评估提供了可复用的方法论。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "fine-tuning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:49:38.200309+00:00"
+}

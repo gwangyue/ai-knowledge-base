@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261205-015",
+  "title": "Edge AI in wonderland",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:48:58.169137+00:00",
+  "collected_at": "2026-12-05T16:48:58.169137+00:00",
+  "summary": "该博客文章探讨了边缘AI（Edge AI）的概念、挑战与机遇，可能涉及在资源受限设备上部署AI模型的技术方案。内容来自Hugging Face Blog，具有技术分享价值，但缺乏具体描述，因此评分中等。",
+  "score": 6,
+  "tags": [
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:49:38.200312+00:00"
+}

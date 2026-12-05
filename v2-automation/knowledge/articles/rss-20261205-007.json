@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-007",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/allenai/molmo3",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:48:58.169098+00:00",
+  "collected_at": "2026-12-05T16:48:58.169098+00:00",
+  "summary": "Molmo 3 是 Hugging Face 博客介绍的开放视觉-语言模型，核心创新在于将 3D 理解与 grounding 能力引入开源 VLM，使模型能够感知空间结构并定位三维场景中的对象。该工作为机器人、具身智能和 3D 场景理解等应用提供了可复现的开放基础，具有较高的技术分享价值。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:49:38.200283+00:00"
+}

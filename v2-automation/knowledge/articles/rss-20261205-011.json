@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-011",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:48:58.169115+00:00",
+  "collected_at": "2026-12-05T16:48:58.169115+00:00",
+  "summary": "该文章探讨了通过配置工程（Harness Engineering）来优化AI代理系统的设计，并以VAKRA和CUGA两个系统为例，分享了从VAKRA的实践中汲取的经验教训。核心价值在于提供了一种基于配置而非代码的代理工程方法，有助于提升系统的可维护性和灵活性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:49:38.200296+00:00"
+}
