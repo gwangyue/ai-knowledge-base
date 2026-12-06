@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261206-001",
+  "title": "The bitter lesson for agent memory",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-06T16:48:52.632177+00:00",
+  "collected_at": "2026-12-06T16:48:52.632177+00:00",
+  "summary": "文章探讨了 AI 智能体记忆机制的设计，借鉴“苦涩的教训”指出依赖手工设计的记忆结构可能不如简单可扩展的方法有效。核心价值在于提醒开发者避免过度工程化，优先采用通用且可随计算规模扩展的记忆方案。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-06T16:49:31.625180+00:00"
+}
