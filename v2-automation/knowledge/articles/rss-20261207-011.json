@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261207-011",
+  "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06379",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:25:25.095435+00:00",
+  "collected_at": "2026-12-07T21:25:25.095435+00:00",
+  "summary": "该论文提出可解释性研究应分为识别、行为、决策和预测四个层级，为不同粒度的解释需求提供了结构化框架。这一分层有助于系统化评估和设计可解释AI方法，推动从局部解释到全局理解的过渡。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:26:10.876866+00:00"
+}

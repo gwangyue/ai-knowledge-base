@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261207-007",
+  "title": "OwnPI: Your Own Principal Investigator",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06341",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:25:25.095420+00:00",
+  "collected_at": "2026-12-07T21:25:25.095420+00:00",
+  "summary": "OwnPI 提出了一种让用户构建个人化 AI 首席研究员（Principal Investigator）的框架，旨在自动化科研流程中的文献调研、假设生成与实验规划等环节。该工作展示了基于大语言模型的智能体在科研辅助场景中的潜力，为研究者提供可定制的自动化研究助手。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "multi-agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:26:10.876854+00:00"
+}

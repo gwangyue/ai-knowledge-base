@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-013",
+  "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06385",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:25:25.095442+00:00",
+  "collected_at": "2026-12-07T21:25:25.095442+00:00",
+  "summary": "该论文提出 HARNESS-SHIFT 方法，使 AI 智能体能够根据工作流变化，在证据引导下自我修改其执行框架（harness），从而提升适应性与任务表现。核心价值在于赋予智能体动态调整自身运行机制的能力，减少人工干预，增强在变化环境中的鲁棒性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-07T21:26:10.876875+00:00"
+}

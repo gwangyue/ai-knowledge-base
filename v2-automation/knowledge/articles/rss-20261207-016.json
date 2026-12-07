@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261207-016",
+  "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06477",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:25:25.095452+00:00",
+  "collected_at": "2026-12-07T21:25:25.095452+00:00",
+  "summary": "该论文研究如何让AI系统模仿人类解决魔方时的策略与技巧，通过分析人类解题模式来设计算法，提升AI在组合优化问题上的表现。其价值在于将人类认知策略融入AI求解过程，为复杂规划问题提供新思路。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:26:10.876882+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-002",
+  "title": "LLM UI smells and how to avoid them",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-07T21:25:24.627197+00:00",
+  "collected_at": "2026-12-07T21:25:24.627197+00:00",
+  "summary": "该文章讨论了大语言模型（LLM）驱动的用户界面中常见的“坏味道”（设计缺陷与反模式），并给出了避免这些问题的实践建议。内容聚焦于提升 LLM 应用的交互体验与可用性，对从事 LLM 产品设计与前端集成的开发者具有较高的参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:26:10.876842+00:00"
+}

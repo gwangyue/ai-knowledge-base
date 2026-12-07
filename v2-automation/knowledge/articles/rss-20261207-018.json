@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-018",
+  "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06496",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:25:25.095460+00:00",
+  "collected_at": "2026-12-07T21:25:25.095460+00:00",
+  "summary": "该论文通过政治问卷研究揭示大语言模型评估分数背后隐藏的不可靠性，提出可审计的证据框架来追踪模型回答的推理过程与一致性。其价值在于推动更透明、可复现的模型评估方法，帮助识别分数掩盖的偏见与不稳定性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:26:10.876887+00:00"
+}
