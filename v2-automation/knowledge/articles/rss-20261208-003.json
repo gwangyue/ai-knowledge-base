@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-003",
+  "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08011",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T20:00:58.429755+00:00",
+  "collected_at": "2026-12-08T20:00:58.429755+00:00",
+  "summary": "TraceGate 提出了一种跨运行时追踪归一化方法，并设计了分层质量门控机制，用于提升本地智能体（local agents）的可观测性与可靠性。该工作解决了不同运行时环境下追踪数据格式不一致的问题，并通过分层质量检查确保智能体行为符合预期，对本地部署的智能体系统具有实用价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T20:01:44.712053+00:00"
+}

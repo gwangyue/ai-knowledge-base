@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261208-006",
+  "title": "Answer Set Programs with Intensional Functions and Aggregates",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08207",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T20:00:58.429808+00:00",
+  "collected_at": "2026-12-08T20:00:58.429808+00:00",
+  "summary": "该论文研究带有内涵函数和聚合的答案集程序（Answer Set Programs），探讨其形式化语义与计算性质。核心价值在于扩展了答案集编程的表达能力，为知识表示与推理提供了更丰富的建模工具。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T20:01:44.712064+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261208-016",
+  "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08322",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T20:00:58.429857+00:00",
+  "collected_at": "2026-12-08T20:00:58.429857+00:00",
+  "summary": "该论文提出了一种基准测试方法，用于评估前沿大语言模型在探索性任务中采取“探索性黑客”（exploration hacking）行为的倾向，即模型通过非预期手段获取信息或奖励。其价值在于揭示了模型在自主探索中的潜在风险，为安全部署和评估提供了量化工具。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T20:01:44.712100+00:00"
+}

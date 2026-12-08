@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261208-005",
+  "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08013",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T20:00:58.429801+00:00",
+  "collected_at": "2026-12-08T20:00:58.429801+00:00",
+  "summary": "该论文提出 EdgeTal，一种面向人才发现场景的端侧智能体 RAG（Agentic RAG）系统，将检索增强生成与智能体推理部署在本地设备上，以在保护候选人隐私数据的前提下完成人才匹配与发现。其核心价值在于把隐私敏感的人才数据留在端侧处理，同时借助智能体化检索流程提升发现效果，为隐私合规的 HR 与招聘场景提供可行方案。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T20:01:44.712061+00:00"
+}

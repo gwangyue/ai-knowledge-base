@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261208-008",
+  "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08227",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T20:00:58.429819+00:00",
+  "collected_at": "2026-12-08T20:00:58.429819+00:00",
+  "summary": "该论文提出将 Agent 作为服务提供方的可调用工具（Agent-as-a-Tool），通过能力迁移机制让上层系统复用已有 Agent 的能力，从而在大规模场景下显著降低 token 消耗。其核心价值在于为多 Agent 与工具调用架构提供了一种兼顾能力复用和推理成本优化的部署范式。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T20:01:44.712075+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-012",
+  "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08258",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T20:00:58.429840+00:00",
+  "collected_at": "2026-12-08T20:00:58.429840+00:00",
+  "summary": "该论文研究了角色扮演场景下大语言模型内部真实性方向的几何结构与因果效应，揭示了模型在角色扮演时如何表征和调控真实性。其价值在于为理解LLM内部真实性机制及提升角色扮演中的事实一致性提供了新的分析视角。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T20:01:44.712087+00:00"
+}
