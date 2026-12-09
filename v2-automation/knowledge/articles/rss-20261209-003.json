@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261209-003",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-09T23:04:48.100854+00:00",
+  "collected_at": "2026-12-09T23:04:48.100854+00:00",
+  "summary": "该文章讨论了限制大型语言模型（LLM）在密码学研究中的使用所带来的负面影响，认为此类限制会阻碍安全研究进展。核心价值在于呼吁平衡安全管控与学术自由，为AI安全政策制定提供批判性视角。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T23:05:38.985770+00:00"
+}

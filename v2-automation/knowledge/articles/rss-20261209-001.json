@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261209-001",
+  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://twitter.com/i/trending/2130681329087906197",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-09T23:04:48.100822+00:00",
+  "collected_at": "2026-12-09T23:04:48.100822+00:00",
+  "summary": "该报道披露 Anthropic CEO 批准通过种子下载盗版书籍用于 AI 训练，涉及 LLM 训练数据来源的版权与合规争议。核心价值在于引发对 AI 训练数据获取伦理、法律风险及行业实践的讨论。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T23:05:38.985746+00:00"
+}

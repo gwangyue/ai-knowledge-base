@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261209-015",
+  "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11929",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T23:04:48.530693+00:00",
+  "collected_at": "2026-12-09T23:04:48.530693+00:00",
+  "summary": "该论文提出在复杂网络上使用广义 L1 Tikhonov 正则化方法，同时解决稀疏图信号重建与可解释谱聚类问题。其核心价值在于将正则化框架统一应用于图信号处理与聚类分析，提升稀疏场景下的重建精度与聚类结果的可解释性。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T23:05:38.985809+00:00"
+}

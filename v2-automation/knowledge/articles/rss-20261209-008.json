@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261209-008",
+  "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11765",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T23:04:48.530660+00:00",
+  "collected_at": "2026-12-09T23:04:48.530660+00:00",
+  "summary": "该论文研究在受限交互条件下，由AI智能体驱动的RTL（寄存器传输级）优化方法，重点评估候选方案并审计物理设计结果。通过证据审计框架，验证了智能体在硬件设计优化中的可行性与效果，为AI辅助芯片设计提供了实证参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "code-generation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T23:05:38.985784+00:00"
+}

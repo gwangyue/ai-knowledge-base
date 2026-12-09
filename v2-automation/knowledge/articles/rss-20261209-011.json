@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261209-011",
+  "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11820",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T23:04:48.530679+00:00",
+  "collected_at": "2026-12-09T23:04:48.530679+00:00",
+  "summary": "该论文提出CRDO-AC架构，使语言模型能够学习在何时释放、修订或升级其决策，从而优化决策流程。核心价值在于通过自适应决策控制提升模型在复杂任务中的可靠性和效率，为LLM的部署与评估提供新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T23:05:38.985800+00:00"
+}

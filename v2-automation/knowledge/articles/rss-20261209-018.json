@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261209-018",
+  "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11965",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T23:04:48.530702+00:00",
+  "collected_at": "2026-12-09T23:04:48.530702+00:00",
+  "summary": "Mortgage-Bench 是一个面向端到端抵押贷款处理智能体的基准测试，旨在系统评估 LLM 智能体在复杂金融工作流中的表现。该基准填补了抵押贷款领域缺乏标准化评估工具的空白，为智能体在真实业务场景中的工具使用、推理和任务完成能力提供了可量化的衡量标准。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "llm",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T23:05:38.985816+00:00"
+}
