@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-019",
+  "title": "CEPlace: Nonsmooth Global Placement via Collapse-Expand Alternation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14236",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708216+00:00",
+  "collected_at": "2026-12-11T01:06:45.708216+00:00",
+  "summary": "CEPlace 提出了一种基于 Collapse-Expand 交替优化的非光滑全局布局方法，用于解决芯片设计中非光滑目标函数的布局问题。该方法通过交替执行收缩与扩展操作，有效处理非光滑性并提升布局质量，为 EDA 物理设计提供了新的优化思路。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006850+00:00"
+}

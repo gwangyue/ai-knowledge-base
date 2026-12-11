@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-005",
+  "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13894",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708160+00:00",
+  "collected_at": "2026-12-11T01:06:45.708160+00:00",
+  "summary": "该论文提出 git-signoff 机制，将人类问责制重新引入由 AI 代理驱动的研究流程。通过在代码提交中强制要求人类签署确认，确保代理生成的研究成果可追溯且有人负责，提升了 AI 辅助研究的可靠性与透明度。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006806+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-018",
+  "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14219",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708213+00:00",
+  "collected_at": "2026-12-11T01:06:45.708213+00:00",
+  "summary": "TMerge 提出了一种可序列化的执行机制，使并发 AI 智能体能够在保持并行速度的同时实现确定性合并，解决了多智能体系统中并发执行与结果一致性之间的冲突。该工作为多智能体系统的可靠部署提供了新的技术路径，具有较高的工程实践价值。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006846+00:00"
+}

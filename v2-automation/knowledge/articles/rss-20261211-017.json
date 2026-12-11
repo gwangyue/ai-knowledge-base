@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-017",
+  "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14209",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708209+00:00",
+  "collected_at": "2026-12-11T01:06:45.708209+00:00",
+  "summary": "该论文提出了一种预算条件下的算子调度方法，用于语言模型程序搜索，旨在在有限计算预算下高效搜索程序空间。核心价值在于通过动态调度算子来平衡搜索质量与资源消耗，提升程序搜索的效率和实用性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006843+00:00"
+}

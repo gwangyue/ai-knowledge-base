@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-015",
+  "title": "Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14083",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708201+00:00",
+  "collected_at": "2026-12-11T01:06:45.708201+00:00",
+  "summary": "该论文提出了一种利用深度学习与进化算法自动生成「木漏れ日」（Komorebi，即树叶间洒落的斑驳光影）设计的方法，将生成模型与进化优化结合以探索符合美学目标的光影图案。其价值在于为计算美学与生成式设计提供了跨学科的技术路径，可应用于建筑采光、视觉艺术与游戏场景生成等领域。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006838+00:00"
+}

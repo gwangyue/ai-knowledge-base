@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-006",
+  "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13901",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708166+00:00",
+  "collected_at": "2026-12-11T01:06:45.708166+00:00",
+  "summary": "该论文提出ELIAS，一种在边缘-云连续体中通过自适应投机解码实现高效LLM推理的方法。其核心价值在于根据边缘和云端的计算资源动态调整投机解码策略，以降低延迟并提升推理效率，为分布式LLM部署提供优化方案。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006809+00:00"
+}

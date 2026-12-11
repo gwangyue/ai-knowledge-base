@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-014",
+  "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14069",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708197+00:00",
+  "collected_at": "2026-12-11T01:06:45.708197+00:00",
+  "summary": "该论文借鉴运动学习中的模块锁定与解锁机制，提出一种上下文推理方法，使自适应智能体能够动态切换或复用已学技能模块。其价值在于提升智能体在非平稳环境中的适应性与学习效率，为持续学习和多任务场景提供新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006836+00:00"
+}

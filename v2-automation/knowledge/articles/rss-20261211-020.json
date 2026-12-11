@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-020",
+  "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14237",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708221+00:00",
+  "collected_at": "2026-12-11T01:06:45.708221+00:00",
+  "summary": "该论文提出滚动 KV 缓存（Rolling KV Caches）机制，用于时间序列基础模型的流式推理，通过复用和滚动更新键值缓存来降低长序列推理的内存与计算开销。其价值在于提升流式场景下的推理效率，使时间序列基础模型能够支持实时、持续的数据流处理。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006853+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-003",
+  "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13814",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708146+00:00",
+  "collected_at": "2026-12-11T01:06:45.708146+00:00",
+  "summary": "该论文提出了 SDGYM，一个用于系统评估生成式关系模型（如关系数据库上的生成模型）在合成数据生成任务上性能的基准测试框架。其核心价值在于填补了关系数据合成领域缺乏标准化评估的空白，为模型比较和选择提供了可复现的基准。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006800+00:00"
+}

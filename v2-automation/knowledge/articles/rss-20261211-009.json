@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-009",
+  "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13965",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708178+00:00",
+  "collected_at": "2026-12-11T01:06:45.708178+00:00",
+  "summary": "该论文提出 Aldebaran，一种针对检索增强生成（RAG）的算法-系统协同设计方法，通过微集群平衡和自适应查询搜索来优化 RAG 的性能与效率。其核心价值在于从系统层面协同优化算法与硬件资源，提升 RAG 在真实部署中的可扩展性和响应速度。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006820+00:00"
+}

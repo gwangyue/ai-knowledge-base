@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-002",
+  "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13798",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:06:45.708141+00:00",
+  "collected_at": "2026-12-11T01:06:45.708141+00:00",
+  "summary": "该论文提出了一种研究理解决策模型，旨在以机器速度实现人类级别的理解，并引入条件边界和模拟方法。其核心价值在于为自动化研究理解提供理论框架和量化评估手段，有助于提升AI辅助科研的效率与可靠性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T01:07:30.006796+00:00"
+}
