@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261212-012",
+  "title": "Personal Agent Market with Verification",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15861",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-12T01:09:53.270376+00:00",
+  "collected_at": "2026-12-12T01:09:53.270376+00:00",
+  "summary": "该论文探讨了个人代理市场中的验证机制，旨在解决代理服务交易中的信任与质量问题。核心价值在于提出了一种结合市场设计与验证协议的方法，以促进可靠个人代理的部署与协作。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-12T01:10:35.379869+00:00"
+}

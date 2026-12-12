@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261212-020",
+  "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.16069",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-12T01:09:53.270414+00:00",
+  "collected_at": "2026-12-12T01:09:53.270414+00:00",
+  "summary": "该论文探讨了规则编译网络（rule-compiled networks）在数据效率方面的表现，这些网络通过溯因局部信用（abductive local credit）训练，并整合了领域理论（domain theory）。研究核心在于量化领域理论对网络训练数据效率的提升价值，为结合符号规则与神经网络的方法提供了实证分析。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-12T01:10:35.379895+00:00"
+}

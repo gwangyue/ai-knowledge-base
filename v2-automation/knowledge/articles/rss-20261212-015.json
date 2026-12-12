@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261212-015",
+  "title": "Can Weight-Space Programming Misalign LLMs?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15908",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-12T01:09:53.270390+00:00",
+  "collected_at": "2026-12-12T01:09:53.270390+00:00",
+  "summary": "该论文探讨权重空间编程（直接修改模型参数）是否会导致大语言模型产生对齐偏移或安全风险，属于模型安全与可解释性交叉方向。其价值在于揭示参数级干预对模型行为与安全对齐的潜在影响，为安全部署与微调实践提供警示。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-12T01:10:35.379878+00:00"
+}

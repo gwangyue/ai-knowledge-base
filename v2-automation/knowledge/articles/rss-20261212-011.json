@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261212-011",
+  "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15841",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-12T01:09:53.270371+00:00",
+  "collected_at": "2026-12-12T01:09:53.270371+00:00",
+  "summary": "VeriTune 提出了一种基于合成数据的偏好对齐方法，用于提升 LLM 生成 RTL 代码的质量。该方法通过自动构造偏好数据对模型进行微调，解决了硬件描述语言领域高质量偏好数据稀缺的问题，为 LLM 辅助芯片设计提供了可行路径。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-12T01:10:35.379866+00:00"
+}

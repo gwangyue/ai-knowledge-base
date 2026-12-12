@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261212-018",
+  "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15968",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-12T01:09:53.270403+00:00",
+  "collected_at": "2026-12-12T01:09:53.270403+00:00",
+  "summary": "该论文提出MEMO方法，利用记忆引导的错误动量来优化长上下文推理中的提示词，通过累积历史错误信息指导提示迭代，提升LLM在长上下文任务中的推理性能。其价值在于为提示工程提供了一种系统化的优化框架，减少人工试错成本。",
+  "score": 7,
+  "tags": [
+    "prompt-engineering",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-12T01:10:35.379889+00:00"
+}
