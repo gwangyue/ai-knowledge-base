@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-006",
+  "title": "The Open Data Behind Nemotron Models",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:29:23.327438+00:00",
+  "collected_at": "2026-12-13T23:29:23.327438+00:00",
+  "summary": "该博客介绍了Nemotron模型系列背后的开放数据，包括数据集的构建、清洗和标注方法，以及如何利用这些数据训练高性能语言模型。其价值在于提供了可复现的数据资源，促进了AI研究的透明性和社区协作。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T23:29:56.019697+00:00"
+}

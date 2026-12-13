@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-015",
+  "title": "Post-quantum SSH on the Hub",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:29:23.327480+00:00",
+  "collected_at": "2026-12-13T23:29:23.327480+00:00",
+  "summary": "该文章介绍了在 Hugging Face Hub 上部署后量子 SSH 的实践，旨在应对量子计算对传统 SSH 加密的威胁。核心价值在于展示了如何将抗量子密码学集成到实际开发平台中，提升远程访问的安全性。",
+  "score": 7,
+  "tags": [
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T23:29:56.019725+00:00"
+}

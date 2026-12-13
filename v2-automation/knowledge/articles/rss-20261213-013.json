@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-013",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:29:23.327471+00:00",
+  "collected_at": "2026-12-13T23:29:23.327471+00:00",
+  "summary": "该文章介绍了 CUGA 框架，一种能够主动唤醒、监听环境、执行动作并反馈结果的智能体系统，展示了其在事件驱动场景下的交互能力。核心价值在于提供了一种让智能体从被动响应转向主动感知与报告的设计模式，提升了自动化任务的实时性和自主性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T23:29:56.019719+00:00"
+}

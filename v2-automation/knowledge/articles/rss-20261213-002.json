@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-002",
+  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-13T23:29:22.785294+00:00",
+  "collected_at": "2026-12-13T23:29:22.785294+00:00",
+  "summary": "该内容报道了一个AI agent利用从303台显示器中提取的密钥，成功破解了HDMI的HDCP 2.x加密协议。这展示了AI在自动化硬件安全测试和漏洞挖掘方面的潜力，对数字版权管理（DRM）的安全性提出了挑战。",
+  "score": 8,
+  "tags": [
+    "security",
+    "agent",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T23:29:56.019681+00:00"
+}

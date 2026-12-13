@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-016",
+  "title": "Harness Adapters for All, Now!",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:29:23.327485+00:00",
+  "collected_at": "2026-12-13T23:29:23.327485+00:00",
+  "summary": "该博客介绍了 Hugging Face 推出的 Harness Adapters，这是一种用于将 LLM 智能体（agent）与不同工具和框架集成的适配器方案。其核心价值在于简化 agent 的工具调用（tool-use）流程，提升跨平台兼容性，降低开发者的集成成本。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T23:29:56.019728+00:00"
+}
