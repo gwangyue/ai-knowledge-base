@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-013",
+  "title": "When Should Agents Build Reusable Tools?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17463",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:29:31.410241+00:00",
+  "collected_at": "2026-12-15T04:29:31.410241+00:00",
+  "summary": "该论文探讨AI智能体在何时应该构建可复用工具，而非每次从头执行任务，涉及工具创建的成本收益权衡与决策策略。它为智能体系统设计提供了关于工具复用与动态构建的实用指导，有助于提升长期效率与资源利用。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:30:08.299511+00:00"
+}

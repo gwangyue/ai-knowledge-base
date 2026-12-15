@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-010",
+  "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17451",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:29:31.410226+00:00",
+  "collected_at": "2026-12-15T04:29:31.410226+00:00",
+  "summary": "该论文研究如何从智能体执行轨迹中学习可复用的偏序技能，将任务分解为带依赖关系的部分有序子目标，从而支持技能在不同任务间的迁移与组合。其价值在于提升智能体技能学习的泛化性和复用效率，减少对大量新轨迹的依赖。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T04:30:08.299501+00:00"
+}

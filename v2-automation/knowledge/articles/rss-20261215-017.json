@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-017",
+  "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17594",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:29:31.410258+00:00",
+  "collected_at": "2026-12-15T04:29:31.410258+00:00",
+  "summary": "该论文提出了KnitDraft基准，包含工业针织机编程的专家修订数据，用于评估和训练AI模型学习工业编程中的迭代修正能力。其价值在于填补了工业领域编程基准的空白，为LLM在专业代码生成与修订任务中的表现提供了量化评估工具。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "code-generation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:30:08.299527+00:00"
+}

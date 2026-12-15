@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-016",
+  "title": "The Agreement Trap in Human-AI Decision-Making",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17588",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:29:31.410254+00:00",
+  "collected_at": "2026-12-15T04:29:31.410254+00:00",
+  "summary": "该论文探讨了人机协作决策中的“协议陷阱”，即人类倾向于过度依赖AI建议，即使AI错误，导致决策质量下降。文章分析了这种依赖行为的成因，并提出了缓解策略，对设计更可靠的人机协作系统具有参考价值。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:30:08.299524+00:00"
+}

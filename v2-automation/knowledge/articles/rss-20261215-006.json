@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-006",
+  "title": "LLMs as Automated Trading Strategy Generators",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17405",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:29:31.410202+00:00",
+  "collected_at": "2026-12-15T04:29:31.410202+00:00",
+  "summary": "该论文探讨了利用大型语言模型（LLM）自动生成交易策略的方法，通过将自然语言描述转化为可执行的交易算法，并评估其生成策略的有效性。核心价值在于展示了LLM在金融量化领域的代码生成与推理能力，为自动化策略开发提供了新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:30:08.299488+00:00"
+}

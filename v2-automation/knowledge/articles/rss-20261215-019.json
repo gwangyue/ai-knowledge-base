@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-019",
+  "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17669",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:29:31.410269+00:00",
+  "collected_at": "2026-12-15T04:29:31.410269+00:00",
+  "summary": "该论文探讨将分布外（OOD）检测技术应用于临床跌倒风险预测模型 ADFICE_IT，以保护代表性不足患者群体的预测安全性。核心价值在于提出面向真实临床部署的 OOD 检测实践方案，提升模型在分布偏移场景下的可靠性与公平性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:30:08.299533+00:00"
+}

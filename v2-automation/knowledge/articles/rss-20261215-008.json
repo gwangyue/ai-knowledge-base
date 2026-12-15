@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-008",
+  "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17425",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:29:31.410217+00:00",
+  "collected_at": "2026-12-15T04:29:31.410217+00:00",
+  "summary": "该论文提出了一种无寄生三频率定律，用于正松弛端口（Positive Relaxation Ports）的建模与分析，旨在消除寄生效应带来的误差。其核心价值在于为相关工程系统提供更精确的频率响应描述，提升模型可靠性。",
+  "score": 5,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T04:30:08.299494+00:00"
+}

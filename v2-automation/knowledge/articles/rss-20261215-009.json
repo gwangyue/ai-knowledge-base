@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-009",
+  "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17446",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:29:31.410221+00:00",
+  "collected_at": "2026-12-15T04:29:31.410221+00:00",
+  "summary": "该论文提出了一种名为“携带证明的假设检验”的新框架，利用AI自动生成可验证的统计推断证明，从而确保假设检验结果的正确性和可靠性。其核心价值在于将形式化验证与统计推断相结合，为AI驱动的数据分析提供了可认证的信任保障。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T04:30:08.299498+00:00"
+}
