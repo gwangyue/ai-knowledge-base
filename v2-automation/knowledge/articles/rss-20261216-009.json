@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-009",
+  "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19200",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:28:36.653438+00:00",
+  "collected_at": "2026-12-16T03:28:36.653438+00:00",
+  "summary": "该论文提出了一种名为“反思-抽象-集成”（Reflect-Abstract-Integrate）的架构蓝图，旨在让智能体从生产环境中的失败中自我进化。其核心价值在于提供了一套系统化的方法，将失败案例转化为可复用的改进策略，从而提升智能体在真实部署中的鲁棒性和持续学习能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T03:29:16.436418+00:00"
+}

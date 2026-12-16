@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-010",
+  "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19215",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:28:36.653442+00:00",
+  "collected_at": "2026-12-16T03:28:36.653442+00:00",
+  "summary": "该论文开发并实证评估了一个基于大语言模型（LLM）的大学数学入学考试阅卷支持系统，旨在辅助教师进行试卷评阅。研究通过实际部署和评估，验证了LLM在数学阅卷场景中的可行性与效果，为教育领域的AI辅助评估提供了实践参考。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T03:29:16.436421+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-013",
+  "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19275",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:28:36.653453+00:00",
+  "collected_at": "2026-12-16T03:28:36.653453+00:00",
+  "summary": "该论文探讨了使用LLM作为评判者（LLM Judges）来测量罕见事件时面临的挑战，如样本稀疏、评估偏差和统计不稳定性，并提出了若干实用的缓解策略。其价值在于为依赖LLM自动评估的稀有事件检测场景提供了可操作的方法论指导。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T03:29:16.436433+00:00"
+}

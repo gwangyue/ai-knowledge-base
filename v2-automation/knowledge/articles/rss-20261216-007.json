@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-007",
+  "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19067",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:28:36.653430+00:00",
+  "collected_at": "2026-12-16T03:28:36.653430+00:00",
+  "summary": "该论文提出 CloudGym，一个用于评估 AI 智能体管理共享云基础设施能力的基准环境，涵盖资源分配、冲突解决与多智能体协作等任务。其价值在于填补了智能体在真实云运维场景下系统性评测的空白，为构建可靠的自主云管理智能体提供量化依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T03:29:16.436411+00:00"
+}
