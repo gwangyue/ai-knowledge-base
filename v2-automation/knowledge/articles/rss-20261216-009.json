@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-009",
-  "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+  "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19200",
+  "source_url": "https://arxiv.org/abs/2612.22981",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:28:36.653438+00:00",
-  "collected_at": "2026-12-16T03:28:36.653438+00:00",
-  "summary": "该论文提出了一种名为“反思-抽象-集成”（Reflect-Abstract-Integrate）的架构蓝图，旨在让智能体从生产环境中的失败中自我进化。其核心价值在于提供了一套系统化的方法，将失败案例转化为可复用的改进策略，从而提升智能体在真实部署中的鲁棒性和持续学习能力。",
+  "published_at": "2026-12-16T18:39:12.938483+00:00",
+  "collected_at": "2026-12-16T18:39:12.938483+00:00",
+  "summary": "该论文提出将智能体的目标达成能力（What Agents Achieve）与其感知和行动方式（How They See and Act）解耦的框架，旨在提升智能体系统的模块化、可解释性和泛化能力。其核心价值在于为智能体设计提供更清晰的分层抽象，有助于评估和优化感知-行动策略与任务目标之间的独立性。",
   "score": 7,
   "tags": [
     "agent",
-    "llm",
-    "reasoning",
-    "deployment"
+    "evaluation",
+    "reasoning"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T03:29:16.436418+00:00"
+  "updated_at": "2026-12-16T18:39:51.000246+00:00"
 }

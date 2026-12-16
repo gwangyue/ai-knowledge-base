@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-015",
-  "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+  "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19277",
+  "source_url": "https://arxiv.org/abs/2612.23085",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:28:36.653464+00:00",
-  "collected_at": "2026-12-16T03:28:36.653464+00:00",
-  "summary": "该论文提出“恢复性集群”（Restorative Swarming）框架，用于分解和修复LLM智能体网络中的行为异常，通过将行为康复任务拆解为可协作的子问题来提升多智能体系统的鲁棒性。其价值在于为智能体网络的故障诊断与行为矫正提供了系统化方法，有助于提升多智能体部署的可靠性。",
+  "published_at": "2026-12-16T18:39:12.938501+00:00",
+  "collected_at": "2026-12-16T18:39:12.938501+00:00",
+  "summary": "该论文提出一种无需生成文本的推理方法，将冻结的决策模型与符号控制器结合进行约束求解，从而在推理任务中避免自回归生成的开销。其核心价值在于展示了一种高效、可解释的推理范式，有望提升复杂约束问题的求解效率与可靠性。",
   "score": 7,
   "tags": [
-    "multi-agent",
+    "reasoning",
     "llm",
-    "agent",
-    "evaluation"
+    "agent"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T03:29:16.436438+00:00"
+  "updated_at": "2026-12-16T18:39:51.000260+00:00"
 }

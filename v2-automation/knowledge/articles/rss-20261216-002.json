@@ -1,18 +1,19 @@
 {
   "id": "rss-20261216-002",
-  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
   "source": "rss:Hacker News (Best)",
-  "source_url": "https://twitter.com/paulg/status/2132515722815316160",
+  "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
   "author": "Hacker News (Best)",
-  "published_at": "2026-12-16T03:28:36.393532+00:00",
-  "collected_at": "2026-12-16T03:28:36.393532+00:00",
-  "summary": "该内容讨论了AI技术向人文与社会科学领域学术论文的渗透趋势，暗示AI在文本分析、知识发现和学术评估方面的应用潜力。其价值在于提醒关注AI跨学科应用带来的方法论变革与伦理挑战。",
-  "score": 5,
+  "published_at": "2026-12-16T18:39:12.551905+00:00",
+  "collected_at": "2026-12-16T18:39:12.551905+00:00",
+  "summary": "该内容讨论了在“停止训练放射科医生”言论十年后，AI 在生成完整 CT 报告时仍有 81-93% 的失败率，揭示了当前 AI 在复杂医学影像报告生成任务上的局限性。其价值在于通过具体数据提醒业界关注 AI 在医疗领域实际部署中的可靠性与评估挑战。",
+  "score": 7,
   "tags": [
-    "llm",
-    "evaluation"
+    "evaluation",
+    "vision",
+    "deployment"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T03:29:16.436401+00:00"
+  "updated_at": "2026-12-16T18:39:51.000233+00:00"
 }

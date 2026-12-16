@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-004",
+  "title": "AI was cheap until we couldn't work without it",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-16T18:39:12.551912+00:00",
+  "collected_at": "2026-12-16T18:39:12.551912+00:00",
+  "summary": "文章探讨了 AI 工具从低成本试验到成为工作流程中不可或缺的依赖后，成本与风险显著上升的现象。它分析了这种依赖如何导致隐性成本增加、供应商锁定以及运维复杂性，并讨论了团队在采用 AI 时需权衡的可持续性与韧性。",
+  "score": 6,
+  "tags": [
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T18:39:51.000239+00:00"
+}

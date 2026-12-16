@@ -1,17 +1,19 @@
 {
   "id": "rss-20261216-008",
-  "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+  "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19157",
+  "source_url": "https://arxiv.org/abs/2612.22969",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:28:36.653434+00:00",
-  "collected_at": "2026-12-16T03:28:36.653434+00:00",
-  "summary": "ProSGS 提出了一种基于概率亚格子尺度闭合的时空湍流生成方法，用于流体模拟中未解析小尺度湍流的统计建模与合成。该方法通过概率框架捕捉亚格子尺度的随机性，提升湍流生成的真实感与物理一致性，对计算流体力学和图形学中的湍流模拟具有应用价值。",
+  "published_at": "2026-12-16T18:39:12.938477+00:00",
+  "collected_at": "2026-12-16T18:39:12.938477+00:00",
+  "summary": "该论文提出 SkillRefiner，一种从历史智能体轨迹中离线提炼和优化技能的方法，旨在提升智能体在后续任务中的表现。其核心价值在于无需在线交互即可利用已有轨迹数据改进技能库，降低训练成本并增强可复用性。",
   "score": 7,
   "tags": [
-    "vision"
+    "agent",
+    "llm",
+    "reasoning"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T03:29:16.436415+00:00"
+  "updated_at": "2026-12-16T18:39:51.000244+00:00"
 }
