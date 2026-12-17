@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261217-017",
+  "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25373",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:52:13.282363+00:00",
+  "collected_at": "2026-12-17T14:52:13.282363+00:00",
+  "summary": "该论文提出利用真实观测数据预测加拿大全境下一年度野火燃烧概率的方法，属于时空预测与灾害风险评估的交叉应用。其价值在于将机器学习应用于大尺度野火风险预测，可为防灾减灾和资源调度提供决策支持。",
+  "score": 6,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T14:52:54.076380+00:00"
+}

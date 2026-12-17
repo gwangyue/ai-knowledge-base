@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-018",
+  "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25399",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:52:13.282367+00:00",
+  "collected_at": "2026-12-17T14:52:13.282367+00:00",
+  "summary": "该论文对用于 alpha 因子研究的文献接地 LLM 智能体进行了消融研究，发现文献接地（grounding）比进化式搜索更有效。研究为金融量化领域的 LLM 智能体设计提供了实证依据，强调了外部知识检索在因子挖掘中的关键作用。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T14:52:54.076382+00:00"
+}

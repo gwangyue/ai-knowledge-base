@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-009",
+  "title": "Calibrating Agentic LLMs for Clinical Prediction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25160",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:52:13.282327+00:00",
+  "collected_at": "2026-12-17T14:52:13.282327+00:00",
+  "summary": "该论文探讨了如何对用于临床预测的智能体大语言模型（Agentic LLMs）进行校准，以提高其预测的可靠性和准确性。核心价值在于针对医疗领域高风险决策场景，提出校准方法以缓解LLM过度自信问题，增强临床预测的可信度。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T14:52:54.076357+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-020",
+  "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25444",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:52:13.282375+00:00",
+  "collected_at": "2026-12-17T14:52:13.282375+00:00",
+  "summary": "该论文探索纯布尔语言模型的预训练与规模化方法，研究在布尔逻辑表示空间而非连续向量空间中构建和扩展语言模型。其价值在于为语言模型架构提供非传统范式，可能带来推理效率与可解释性方面的新思路。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T14:52:54.076387+00:00"
+}
