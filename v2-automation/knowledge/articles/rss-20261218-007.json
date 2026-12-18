@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261218-007",
+  "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27320",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:40:51.758760+00:00",
+  "collected_at": "2026-12-18T14:40:51.758760+00:00",
+  "summary": "该内容探讨了企业环境中 AI 从助手向同事角色的演进，聚焦于 AI 智能体的自主性、协作能力及部署挑战。其价值在于为企业采用智能体技术提供了架构与治理层面的参考框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment",
+    "multi-agent",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:41:30.649542+00:00"
+}

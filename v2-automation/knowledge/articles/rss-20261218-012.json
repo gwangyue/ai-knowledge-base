@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-012",
+  "title": "acumen: optimizing package-specific agentic skills",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27552",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:40:51.758784+00:00",
+  "collected_at": "2026-12-18T14:40:51.758784+00:00",
+  "summary": "该论文提出 Acumen 方法，针对软件包特定场景优化智能体技能（agentic skills），通过定制化技能提升智能体在包级任务中的表现。其价值在于为智能体工具使用和代码生成提供更精细的优化策略，增强实际部署中的实用性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:41:30.649572+00:00"
+}

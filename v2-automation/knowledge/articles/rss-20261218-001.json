@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261218-001",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://wisdomtable.ai/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-18T14:40:51.444715+00:00",
+  "collected_at": "2026-12-18T14:40:51.444715+00:00",
+  "summary": "一位80岁开发者利用AI构建了一个智慧游乐场（wisdom playground），展示了AI在个人知识探索与交互中的应用。该项目体现了低门槛的AI工具使用和创意实现，对非专业开发者具有启发意义。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "prompt-engineering"
+  ],
+  "audience": "beginner",
+  "status": "review",
+  "updated_at": "2026-12-18T14:41:30.649516+00:00"
+}

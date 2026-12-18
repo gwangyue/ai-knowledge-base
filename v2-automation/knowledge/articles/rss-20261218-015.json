@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261218-015",
+  "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27611",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:40:51.758795+00:00",
+  "collected_at": "2026-12-18T14:40:51.758795+00:00",
+  "summary": "该论文研究低秩压缩（如 LoRA 类方法）对 LLM 智能体（agent）能力的影响，量化压缩带来的“智能体成本”，即在工具调用、多步推理等 agentic 任务上的性能损失。其价值在于为部署阶段权衡模型压缩与智能体可靠性提供实证依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:41:30.649584+00:00"
+}

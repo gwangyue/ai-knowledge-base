@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261218-006",
+  "title": "Reliable Activation Steering under Sampling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27282",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:40:51.758753+00:00",
+  "collected_at": "2026-12-18T14:40:51.758753+00:00",
+  "summary": "该论文研究了在采样（随机生成）条件下激活引导（activation steering）的可靠性问题，旨在提升对语言模型内部表示进行干预时的稳定性和可预测性。其核心价值在于为模型可控生成和可解释性研究提供更稳健的引导方法，减少采样噪声对干预效果的影响。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-18T14:41:30.649539+00:00"
+}
