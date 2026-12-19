@@ -1,0 +1,20 @@
+{
+  "id": "github-20261219-010",
+  "title": "Ebony-Vinyl/dsh-our-free-model",
+  "source": "github",
+  "source_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "author": "Ebony-Vinyl",
+  "published_at": "2026-12-19T13:44:04Z",
+  "collected_at": "2026-12-19T13:51:31.797176+00:00",
+  "summary": "该项目是一个本地 AI 路由网关与 Agent 客户端接管工具，通过复用各家客户端登录态，将 170+ 家模型额度统一接入本地 Agent，并提供 OpenAI/Anthropic 兼容接口、多账号路由、签到、余额与请求报表管理。它还支持长期记忆、智能模型选择以及一键部署开源本地对话/TTS/生图/视频模型，旨在让用户免费、不限量地使用 Kimi K3.1 Pro、DeepSeek V4.1 Flash 等前沿模型。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T13:52:14.196876+00:00"
+}

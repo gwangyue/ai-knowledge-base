@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261219-010",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T13:51:34.392405+00:00",
+  "collected_at": "2026-12-19T13:51:34.392405+00:00",
+  "summary": "Hugging Face 发布 tokenizers v1.0.0，主打更快的分词性能、更严格的正确性保证以及跨平台一致性，是 NLP 与 LLM 训练/推理基础设施的重要版本升级。该版本对依赖分词管线的开发者具有直接的性能与可靠性价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T13:52:14.196925+00:00"
+}

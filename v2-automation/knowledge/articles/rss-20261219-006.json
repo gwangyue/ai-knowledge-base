@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261219-006",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T13:51:34.392389+00:00",
+  "collected_at": "2026-12-19T13:51:34.392389+00:00",
+  "summary": "Granite Switch 4.1.2 是 IBM 推出的模型路由/切换机制，用于将前沿大模型与 Granite 系列模型组合，按任务或成本动态选择最合适的模型以增强整体效果。该内容属于模型编排与部署层面的实用技术分享，对构建混合模型推理系统有参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T13:52:14.196912+00:00"
+}

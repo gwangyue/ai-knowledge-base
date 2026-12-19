@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261219-008",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/smolswarm",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T13:51:34.392397+00:00",
+  "collected_at": "2026-12-19T13:51:34.392397+00:00",
+  "summary": "SmolSwarm 提出一种通过自蒸馏让小型模型群体学习协作的方法，使多个小模型能够通过相互学习提升整体任务表现。该工作探索了在资源受限条件下用多智能体协作替代单一大型模型的路径，对低成本部署和模型协同推理具有参考价值。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T13:52:14.196917+00:00"
+}

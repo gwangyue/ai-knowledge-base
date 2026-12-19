@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261219-002",
+  "title": "Lies, damned lies, and AI benchmarks",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-19T13:51:33.061903+00:00",
+  "collected_at": "2026-12-19T13:51:33.061903+00:00",
+  "summary": "文章探讨了AI基准测试（benchmarks）的局限性，指出其可能被操纵或无法真实反映模型能力，类似于“谎言、该死的谎言和统计数字”的讽刺。内容强调了在评估AI系统时需警惕基准测试的误导性，并可能讨论了更可靠的评估方法，对AI研究者和实践者具有警示价值。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T13:52:14.196901+00:00"
+}
