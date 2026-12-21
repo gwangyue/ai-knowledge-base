@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261221-015",
+  "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29776",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:35:16.382504+00:00",
+  "collected_at": "2026-12-21T17:35:16.382504+00:00",
+  "summary": "该论文通过预注册实验检验 LLM 动作门控（action gate）在读取智能体解释时是否会出现相关失败，即门控判断与智能体自身推理错误是否同向耦合。研究聚焦于智能体安全与可靠性评估，为设计更稳健的工具调用门控机制提供实证依据。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:35:52.843186+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261221-014",
+  "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29759",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:35:16.382500+00:00",
+  "collected_at": "2026-12-21T17:35:16.382500+00:00",
+  "summary": "该论文提出了一种概率引导的推理方法，构建了新的弹性测试时推理范式，通过在推理过程中利用概率信号动态调整计算投入，从而在准确率与推理成本之间实现灵活权衡。其价值在于为 LLM 测试时扩展提供了一种可自适应分配算力的通用框架。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-21T17:35:52.843184+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261221-018",
+  "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29805",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:35:16.382513+00:00",
+  "collected_at": "2026-12-21T17:35:16.382513+00:00",
+  "summary": "该论文对学生作文与代码场景中已发布的文本水印检测器进行审计，评估其在真实学术与编程文本上的检测准确性与鲁棒性。研究揭示了现有水印方案在跨领域应用中的局限与误判风险，为水印检测器的部署与可信度评估提供了实证依据。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:35:52.843193+00:00"
+}

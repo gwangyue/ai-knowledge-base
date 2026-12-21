@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261221-012",
+  "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29743",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:35:16.382494+00:00",
+  "collected_at": "2026-12-21T17:35:16.382494+00:00",
+  "summary": "该论文研究了利用智能苹果传感器记录的历史数据预测苹果硬度，并对比了循环神经网络与表格模型的效果。其价值在于为农产品质量预测提供了一种基于时序传感器数据的建模方法，并明确了不同模型在该任务上的适用性。",
+  "score": 6,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:35:52.843180+00:00"
+}

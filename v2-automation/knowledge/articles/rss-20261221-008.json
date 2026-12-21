@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261221-008",
+  "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29685",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:35:16.382480+00:00",
+  "collected_at": "2026-12-21T17:35:16.382480+00:00",
+  "summary": "该论文研究了大型语言模型（LLM）在自我知识（self-knowledge）和自我相关倾向（self-regarding disposition）指标上的规模扩展关系与家族相似性效应。通过分析不同模型家族和参数规模下的表现，揭示了模型自我认知能力随规模变化的规律以及同家族模型间的行为相似性，为评估LLM的自我认知与对齐特性提供了新视角。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:35:52.843169+00:00"
+}

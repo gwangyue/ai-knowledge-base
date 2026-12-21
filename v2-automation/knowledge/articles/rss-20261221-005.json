@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261221-005",
+  "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29581",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:35:16.382433+00:00",
+  "collected_at": "2026-12-21T17:35:16.382433+00:00",
+  "summary": "该论文提出一种从观察到的用户行为中归纳出连贯（consilient）用户画像的方法，用于语言模型驱动的用户模拟。其核心价值在于提升用户模拟的真实性与一致性，为对话系统评估和个性化交互提供更可靠的基础。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:35:52.843162+00:00"
+}

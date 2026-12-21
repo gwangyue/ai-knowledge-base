@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261221-011",
+  "title": "Encoding Move Recommendations using Hanabi Hints",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29698",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:35:16.382491+00:00",
+  "collected_at": "2026-12-21T17:35:16.382491+00:00",
+  "summary": "该论文探讨了如何利用《花火》（Hanabi）游戏中的提示机制来编码移动建议，以促进多智能体协作中的隐式通信。其核心价值在于为多智能体系统中的意图传递和协调策略提供了一种新颖的编码思路，有助于提升协作效率。",
+  "score": 6,
+  "tags": [
+    "multi-agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:35:52.843178+00:00"
+}

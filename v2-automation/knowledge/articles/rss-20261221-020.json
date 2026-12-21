@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261221-020",
+  "title": "Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29807",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:35:16.382519+00:00",
+  "collected_at": "2026-12-21T17:35:16.382519+00:00",
+  "summary": "该论文提出 Confidence Coordination 框架，通过自适应分解与执行机制协调长时程任务中的置信度，提升 AI 智能体在复杂多步骤任务中的规划与执行可靠性。其核心价值在于为长时程任务提供了一种基于置信度动态调整分解粒度和执行策略的方法，有助于减少错误累积并提高任务完成率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:35:52.843199+00:00"
+}
