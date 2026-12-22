@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-010",
+  "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31537",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:33:48.003679+00:00",
+  "collected_at": "2026-12-22T15:33:48.003679+00:00",
+  "summary": "该论文提出了一种隐私优先的多智能体AI虚拟咨询师系统，用于SBIRT（筛查、简短干预和转介治疗），通过集成大型虚拟形象模型与零保留架构，在提供交互式咨询服务的同时确保用户数据不被存储。其核心价值在于将多智能体协作、虚拟形象交互与严格的隐私保护相结合，为敏感健康咨询场景提供可部署的AI解决方案。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:34:28.692195+00:00"
+}

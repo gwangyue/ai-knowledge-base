@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-002",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://commontraces.org/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-22T15:33:47.717248+00:00",
+  "collected_at": "2026-12-22T15:33:47.717248+00:00",
+  "summary": "该内容呼吁开发者上传AI agent的运行日志，以构建大规模、真实的agent交互数据集，用于加速开源LLM的研究与训练。其核心价值在于解决agent领域高质量训练数据稀缺的问题，通过社区协作推动更强大的开源模型发展。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:34:28.692176+00:00"
+}

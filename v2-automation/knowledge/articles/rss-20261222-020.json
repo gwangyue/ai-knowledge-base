@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-020",
+  "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31743",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:33:48.003720+00:00",
+  "collected_at": "2026-12-22T15:33:48.003720+00:00",
+  "summary": "该内容探讨在冻结大语言模型参数的前提下，利用强化学习训练 AI Agent 的策略，使模型无需微调即可通过 RL 优化决策与工具使用行为。其价值在于降低训练成本与部署门槛，为基于现有 LLM 构建可学习 Agent 提供可行路径。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:34:28.692225+00:00"
+}

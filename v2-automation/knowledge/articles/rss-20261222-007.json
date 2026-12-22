@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-007",
+  "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31455",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:33:48.003667+00:00",
+  "collected_at": "2026-12-22T15:33:48.003667+00:00",
+  "summary": "该论文提出了 DeskEval-Slides，一个面向 AI 演示文稿生成的生产对齐、细粒度基准测试集。其核心价值在于填补了现有评估方法在真实生产场景和细粒度质量衡量上的空白，为评估和提升 AI 生成幻灯片的能力提供了更可靠的标准化工具。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:34:28.692186+00:00"
+}

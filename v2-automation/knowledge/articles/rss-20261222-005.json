@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-005",
+  "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31364",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:33:48.003625+00:00",
+  "collected_at": "2026-12-22T15:33:48.003625+00:00",
+  "summary": "该论文探讨材料科学领域对 AI 的“抗性”，将材料科学比作 AI 时代的“堡垒”，分析其数据稀缺、物理约束强、实验验证成本高等特点如何构成 AI 应用壁垒。内容有助于理解 AI 在科学发现中的边界与挑战，对评估 AI 在材料研究中的适用性有参考价值。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:34:28.692180+00:00"
+}

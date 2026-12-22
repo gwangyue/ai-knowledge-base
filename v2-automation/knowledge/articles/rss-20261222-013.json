@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-013",
+  "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31608",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:33:48.003692+00:00",
+  "collected_at": "2026-12-22T15:33:48.003692+00:00",
+  "summary": "该论文提出利用多个大语言模型之间的分歧信号来判断何时需要人工介入，应用于生物医学实体映射的审核流程。其核心价值在于将模型不确定性转化为可操作的审核触发机制，在保证映射质量的同时降低人工审核成本。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "multi-agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:34:28.692207+00:00"
+}
