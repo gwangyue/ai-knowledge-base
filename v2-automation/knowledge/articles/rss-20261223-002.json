@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261223-002",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://mistral.ai/news/mistral-discovery/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-23T15:30:29.048966+00:00",
+  "collected_at": "2026-12-23T15:30:29.048966+00:00",
+  "summary": "Mistral 推出面向科学家的前沿 AI 模型 Discovery，旨在将先进的大语言模型能力开放给科研社区，支持科学发现与复杂推理任务。该发布体现了 AI 在专业科学领域的落地价值，为研究人员提供了可访问的前沿工具。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728699+00:00"
+}

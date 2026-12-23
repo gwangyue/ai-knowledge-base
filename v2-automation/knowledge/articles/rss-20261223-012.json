@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261223-012",
+  "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35756",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:30:29.197892+00:00",
+  "collected_at": "2026-12-23T15:30:29.197892+00:00",
+  "summary": "该论文提出 DemandKV，一种面向 LLM 推理服务的分层 KV 缓存与学习稀疏注意力机制，旨在降低长上下文场景下的 KV 缓存内存占用与计算开销。其核心价值在于通过按需分层缓存和稀疏注意力学习，在保持生成质量的同时提升推理吞吐与部署效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728729+00:00"
+}

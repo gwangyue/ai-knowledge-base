@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261223-015",
+  "title": "FlipPy: Pythonic Probabilistic Programming",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35808",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:30:29.197904+00:00",
+  "collected_at": "2026-12-23T15:30:29.197904+00:00",
+  "summary": "FlipPy 是一个面向 Python 开发者的概率编程库，旨在以符合 Python 习惯的语法简化概率模型的构建与推断。其价值在于降低概率编程的入门门槛，让数据科学家和工程师能更自然地表达不确定性建模与贝叶斯推断。",
+  "score": 6,
+  "tags": [
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728737+00:00"
+}

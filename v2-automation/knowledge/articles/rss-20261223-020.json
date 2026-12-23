@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261223-020",
+  "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35873",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:30:29.197925+00:00",
+  "collected_at": "2026-12-23T15:30:29.197925+00:00",
+  "summary": "该论文指出当前对思维链（Chain-of-Thought）可控性的评估存在“诱发不足”问题，即评测设计未能充分激发模型的可控推理能力，导致评估结果可能低估或误判模型表现。文章分析了现有评估方法的局限，并提出了改进评估设计的建议，对提升LLM推理可控性评测的可靠性具有参考价值。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728751+00:00"
+}

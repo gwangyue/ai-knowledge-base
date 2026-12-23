@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261223-019",
+  "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35870",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:30:29.197921+00:00",
+  "collected_at": "2026-12-23T15:30:29.197921+00:00",
+  "summary": "该论文提出了一种双层内核验证与多轮共识机制，用于将巴比伦塔木德这一庞大法律语料库形式化，确保形式化过程的准确性与一致性。其核心价值在于为大规模、复杂法律文本的自动化形式化提供了可验证的方法框架，并展示了多轮共识在提升形式化质量方面的有效性。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728748+00:00"
+}

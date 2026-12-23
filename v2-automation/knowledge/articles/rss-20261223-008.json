@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261223-008",
+  "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35713",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:30:29.197875+00:00",
+  "collected_at": "2026-12-23T15:30:29.197875+00:00",
+  "summary": "该论文在完整的 525 例 HealthBench Professional 基准上，通过三臂（three-arm）对照实验评估 CliniAtlas 的 agentic harness（智能体执行框架），系统比较不同配置下的医疗问答表现。其价值在于为医疗领域 LLM 智能体框架提供大规模、可复现的评测证据，帮助理解 harness 设计对专业医疗任务性能的影响。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728712+00:00"
+}

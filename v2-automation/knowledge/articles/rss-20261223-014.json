@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261223-014",
+  "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35807",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:30:29.197900+00:00",
+  "collected_at": "2026-12-23T15:30:29.197900+00:00",
+  "summary": "该论文研究智能体轨迹中的信用分配问题，提出用反事实真值（counterfactual ground truth）来评估轨迹中每一步动作的贡献。其核心价值在于为多步智能体决策提供更准确的归因信号，可用于改进强化学习训练与轨迹评估。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728734+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261223-009",
+  "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35728",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:30:29.197879+00:00",
+  "collected_at": "2026-12-23T15:30:29.197879+00:00",
+  "summary": "该论文提出了 FinMAS 基准，用于评估金融多智能体系统中的间接提示注入攻击。它揭示了多智能体协作场景下的新型安全风险，并提供了系统化的评估方法，对构建安全的金融 AI 系统具有重要参考价值。",
+  "score": 7,
+  "tags": [
+    "security",
+    "multi-agent",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728715+00:00"
+}

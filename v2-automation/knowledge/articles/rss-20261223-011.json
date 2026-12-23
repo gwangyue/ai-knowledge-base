@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261223-011",
+  "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35740",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:30:29.197888+00:00",
+  "collected_at": "2026-12-23T15:30:29.197888+00:00",
+  "summary": "该论文探讨了在ECG和粒子对撞机异常检测任务中，经过充分调优的经典基线是否仍能保持量子优势。通过系统性的基线调优实验，作者评估了量子机器学习方法的实际竞争力，为量子优势的严谨评估提供了方法论参考。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-23T15:31:07.728721+00:00"
+}
