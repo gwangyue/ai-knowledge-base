@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261224-018",
+  "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38052",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:25:59.252911+00:00",
+  "collected_at": "2026-12-24T15:25:59.252911+00:00",
+  "summary": "该论文提出BG-AGT，一个由自然语言驱动的智能体编排框架，用于端到端的细菌比较基因组学分析。它利用LLM智能体自动协调生物信息学工具与流程，降低了基因组分析的技术门槛，提升了分析效率与可重复性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:26:38.056973+00:00"
+}

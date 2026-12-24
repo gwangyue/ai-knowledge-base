@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261224-020",
+  "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38067",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:25:59.252916+00:00",
+  "collected_at": "2026-12-24T15:25:59.252916+00:00",
+  "summary": "该论文提出利用累积期望（Accumulated Expectations）机制来提升智能体在动态环境中的适应能力，核心在于让智能体基于历史交互中积累的期望信息调整策略，从而更有效地应对环境变化。其价值在于为动态场景下的智能体决策与自适应学习提供了一种新的思路，适用于需要持续适应环境变化的 agent 研究。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:26:38.056977+00:00"
+}

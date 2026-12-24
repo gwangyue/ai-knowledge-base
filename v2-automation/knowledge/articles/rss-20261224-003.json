@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261224-003",
+  "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37840",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:25:59.252865+00:00",
+  "collected_at": "2026-12-24T15:25:59.252865+00:00",
+  "summary": "该论文提出“叙事供应链”框架，用于追踪LLM在训练、蒸馏和部署交接过程中行为安全证据的传递与演变。通过范围界定这些交接环节，它揭示了安全证据可能丢失或失真的风险，为构建更可靠的安全评估与部署流程提供了系统性视角。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:26:38.056933+00:00"
+}

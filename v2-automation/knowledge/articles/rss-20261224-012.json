@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-012",
+  "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38007",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:25:59.252895+00:00",
+  "collected_at": "2026-12-24T15:25:59.252895+00:00",
+  "summary": "该论文提出一个三层框架，用于在生产环境中定位多智能体工作流中的错误来源，帮助区分错误发生在单个智能体、智能体间交互还是工作流编排层面。其价值在于为多智能体系统的调试、监控与可靠性评估提供结构化方法，提升生产部署的可观测性。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:26:38.056954+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261224-013",
+  "title": "Small Language Models as Autonomous Operational Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38017",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:25:59.252897+00:00",
+  "collected_at": "2026-12-24T15:25:59.252897+00:00",
+  "summary": "该论文探讨将小型语言模型（SLM）作为自主操作代理的可行性与方法，旨在以更低成本、更低延迟实现可部署的智能体系统。其核心价值在于为资源受限场景下的自主代理提供轻量化解决方案，并可能涉及针对操作任务的微调与评估策略。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:26:38.056958+00:00"
+}

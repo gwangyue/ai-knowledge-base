@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261224-004",
+  "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37875",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:25:59.252869+00:00",
+  "collected_at": "2026-12-24T15:25:59.252869+00:00",
+  "summary": "该论文提出了 MathStack-DE 语料库，结合自然语言与符号数学表达，并支持可执行评分机制，用于评估和训练数学推理模型。其核心价值在于提供可自动验证的数学问题求解基准，推动 LLM 在符号推理与代码生成方面的能力提升。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "code-generation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:26:38.056935+00:00"
+}
