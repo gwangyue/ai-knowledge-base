@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-016",
+  "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40053",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:28:33.295407+00:00",
+  "collected_at": "2026-12-25T15:28:33.295407+00:00",
+  "summary": "该论文提出 Iris Safety Evaluations，一套用于基准测试大语言模型在不同内容危害类别下拒绝行为的评估框架。其核心价值在于系统化衡量模型的安全对齐与过度拒绝之间的权衡，为安全评估提供可复现的标准化方法。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T15:29:13.135791+00:00"
+}

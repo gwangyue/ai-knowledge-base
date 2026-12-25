@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-012",
+  "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39907",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:28:33.295397+00:00",
+  "collected_at": "2026-12-25T15:28:33.295397+00:00",
+  "summary": "GeoTENET 提出了一种面向地理空间智能体推理的框架，将规划（Plans）与证据（Evidence）相结合，以提升地理空间任务中的推理准确性与可解释性。该工作探索了智能体在复杂地理空间场景下的规划与证据整合机制，为地理空间 AI 推理提供了新的方法思路。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T15:29:13.135785+00:00"
+}

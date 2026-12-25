@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-020",
+  "title": "Agentic AI in Project Management",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40131",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:28:33.295417+00:00",
+  "collected_at": "2026-12-25T15:28:33.295417+00:00",
+  "summary": "该内容探讨了Agentic AI（智能体AI）在项目管理中的应用，核心在于利用自主智能体执行任务规划、资源分配和进度跟踪等项目管理活动。其价值在于展示如何通过智能体技术提升项目管理的自动化水平和决策效率。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T15:29:13.135799+00:00"
+}

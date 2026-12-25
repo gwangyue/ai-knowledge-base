@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-017",
+  "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40074",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:28:33.295410+00:00",
+  "collected_at": "2026-12-25T15:28:33.295410+00:00",
+  "summary": "该论文探讨了语言模型中特质含义的潜意识痕迹，通过分析模型内部表征发现，特质概念（如“爱大象”）会以隐含方式影响看似无关的行为（如书写更大的数字），揭示了模型对抽象特质语义的深层编码机制。其价值在于为理解LLM内部语义表征和潜在偏见提供了新的分析视角。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T15:29:13.135794+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-019",
+  "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40123",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:28:33.295415+00:00",
+  "collected_at": "2026-12-25T15:28:33.295415+00:00",
+  "summary": "该论文研究在状态不可观测且动作具有非确定性的规划问题，提出一种引导式规划方法，使智能体能够在盲态下进行有效决策。其价值在于为部分可观测环境下的规划提供了新思路，可应用于机器人导航、自动化系统等场景。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T15:29:13.135798+00:00"
+}
