@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261227-002",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-27T15:04:06.351774+00:00",
+  "collected_at": "2026-12-27T15:04:06.351774+00:00",
+  "summary": "该内容指出前沿AI模型的能力大约在11个月后就能以笔记本大小的开源模型形式出现，揭示了开源模型追赶闭源前沿模型的快速迭代趋势。这一观察对评估AI能力扩散速度、本地部署可行性和技术选型具有参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-27T15:04:44.639084+00:00"
+}
