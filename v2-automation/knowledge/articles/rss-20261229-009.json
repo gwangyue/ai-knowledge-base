@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-009",
+  "title": "A Tractable Circuit Zoo",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41599",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:13:26.739363+00:00",
+  "collected_at": "2026-12-29T16:13:26.739363+00:00",
+  "summary": "该论文提出了一套可处理的电路动物园（Circuit Zoo），旨在系统化地收集、分类和分析神经网络中的可解释性电路，为机制可解释性研究提供标准化的基准与工具。其价值在于降低电路发现与验证的门槛，促进不同方法之间的可比性和可复现性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T16:14:03.670655+00:00"
+}

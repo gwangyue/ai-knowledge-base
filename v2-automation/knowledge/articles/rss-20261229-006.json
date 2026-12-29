@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-006",
+  "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41536",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:13:26.739342+00:00",
+  "collected_at": "2026-12-29T16:13:26.739342+00:00",
+  "summary": "该论文针对一个循环不等式，给出了精确的Positivstellensatz证书、等号成立条件的完整刻画，并在Lean 4中完成了形式化证明。同时，文章以该案例研究展示了DMVK验证内核的能力驱动升级过程，体现了形式化验证与自动定理证明在数学不等式证明中的实际应用价值。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T16:14:03.670645+00:00"
+}

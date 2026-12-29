@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-011",
+  "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41617",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:13:26.739374+00:00",
+  "collected_at": "2026-12-29T16:13:26.739374+00:00",
+  "summary": "该论文提出了一种基于K-spin Ising模型的课程学习方法，用于解决图上的组合优化问题。通过设计从简单到复杂的课程策略，该方法提升了优化算法在复杂图结构上的收敛性和解的质量，为组合优化与机器学习结合提供了新思路。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T16:14:03.670665+00:00"
+}

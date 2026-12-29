@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-016",
+  "title": "AfterSWE: What Coding Agents Leave Behind",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41689",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:13:26.739399+00:00",
+  "collected_at": "2026-12-29T16:13:26.739399+00:00",
+  "summary": "该论文探讨了编码智能体（Coding Agents）在完成任务后遗留的产物（如代码、配置、文档等），并分析了这些遗留物对后续开发、维护和安全的影响。其价值在于为评估编码智能体的实际效用和长期影响提供了新的视角。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T16:14:03.670681+00:00"
+}

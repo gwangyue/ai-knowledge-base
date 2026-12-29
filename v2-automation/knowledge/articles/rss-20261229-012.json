@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-012",
+  "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41627",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:13:26.739378+00:00",
+  "collected_at": "2026-12-29T16:13:26.739378+00:00",
+  "summary": "该论文提出 PhyloBandits，一种面向系统发育推断的上下文赌博机框架，通过动作依赖的支持集实现证据自适应推断。其核心价值在于将序列证据与树结构搜索动态结合，提升推断效率与准确性。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T16:14:03.670668+00:00"
+}

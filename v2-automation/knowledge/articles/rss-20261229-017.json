@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-017",
+  "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41708",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:13:26.739404+00:00",
+  "collected_at": "2026-12-29T16:13:26.739404+00:00",
+  "summary": "该工作提出了面向土耳其语文档解析的视觉语言OCR模型MoganOCR-TR，并构建了页面级基准测试TurkishOCR-Bench。其价值在于填补了土耳其语OCR评测资源的空白，为多语言文档理解模型的训练与评估提供了针对性方案。",
+  "score": 6,
+  "tags": [
+    "vision",
+    "evaluation",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T16:14:03.670684+00:00"
+}

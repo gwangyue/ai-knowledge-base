@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-020",
+  "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41747",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:13:26.739422+00:00",
+  "collected_at": "2026-12-29T16:13:26.739422+00:00",
+  "summary": "该论文提出StePO方法，通过步骤控制的结构演化与因果归因实现任务级提示优化，旨在提升LLM在复杂任务中的提示效果。其核心价值在于将结构演化与因果分析结合，为提示工程提供更系统化的优化框架。",
+  "score": 7,
+  "tags": [
+    "prompt-engineering",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T16:14:03.670695+00:00"
+}
