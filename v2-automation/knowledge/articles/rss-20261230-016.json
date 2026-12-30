@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-016",
+  "title": "Neo-Vitalist Intuitions About AI Consciousness",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45740",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T15:52:08.121490+00:00",
+  "collected_at": "2026-12-30T15:52:08.121490+00:00",
+  "summary": "该论文探讨了关于AI意识的'新活力论直觉'，即人们倾向于将AI系统视为具有内在生命或意识倾向的认知偏差。文章分析了这种直觉的哲学根源及其对AI伦理、安全和人机交互的影响，为理解公众对AI意识的误解提供了概念框架。",
+  "score": 5,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T15:52:46.114226+00:00"
+}

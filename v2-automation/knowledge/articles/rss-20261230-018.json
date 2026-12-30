@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-018",
+  "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45800",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T15:52:08.121496+00:00",
+  "collected_at": "2026-12-30T15:52:08.121496+00:00",
+  "summary": "该论文将世界模型建模为版本空间（version spaces），用于在隐藏规则下实现安全的工具使用，使智能体能够在规则未知或部分可观测的环境中推断并遵守约束。其核心价值在于为 LLM 智能体的工具调用提供形式化的安全推理框架，降低因规则不明确导致的误用风险。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "reasoning",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T15:52:46.114228+00:00"
+}

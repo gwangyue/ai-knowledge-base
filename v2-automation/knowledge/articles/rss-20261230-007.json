@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-007",
+  "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45553",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T15:52:08.121462+00:00",
+  "collected_at": "2026-12-30T15:52:08.121462+00:00",
+  "summary": "该论文提出了一种AI增强的整体性建筑维护方法，旨在通过整合多种AI技术（如计算机视觉、传感器数据和预测模型）来优化建筑维护流程。其核心价值在于提供系统化的框架，提升维护效率并降低长期成本，但具体技术细节和实验验证尚需进一步了解。",
+  "score": 6,
+  "tags": [
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T15:52:46.114208+00:00"
+}

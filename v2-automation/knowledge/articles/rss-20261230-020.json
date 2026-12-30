@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-020",
+  "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45869",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T15:52:08.121502+00:00",
+  "collected_at": "2026-12-30T15:52:08.121502+00:00",
+  "summary": "该论文提出了 TeamworkBench，一个用于评估 Minecraft 中多智能体协作的范式无关基准测试。它旨在提供统一的评估框架，以衡量不同多智能体方法在复杂协作任务中的表现，推动多智能体协作研究的发展。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "evaluation",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T15:52:46.114231+00:00"
+}
