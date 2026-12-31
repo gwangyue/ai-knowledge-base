@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-011",
+  "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47351",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:59:21.572327+00:00",
+  "collected_at": "2026-12-31T15:59:21.572327+00:00",
+  "summary": "该论文提出 QuRepair，一种诊断引导的 LLM 修复方法，用于多框架量子软件中的程序错误修复。其核心价值在于结合诊断信息引导大语言模型进行代码修复，并支持多种量子编程框架，提升了量子软件开发的自动化调试与修复能力。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T16:00:01.285594+00:00"
+}

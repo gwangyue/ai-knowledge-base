@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-014",
+  "title": "An engine that derives its own scientific questions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47516",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:59:21.572338+00:00",
+  "collected_at": "2026-12-31T15:59:21.572338+00:00",
+  "summary": "该论文提出了一种能够自主推导科学问题的引擎，旨在让AI系统主动生成研究假设而非被动回答，从而推动自动化科学发现。其核心价值在于展示了AI从工具向自主研究者角色转变的潜力，为科学探索提供了新的范式。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T16:00:01.285600+00:00"
+}

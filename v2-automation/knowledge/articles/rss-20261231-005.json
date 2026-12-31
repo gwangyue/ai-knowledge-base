@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261231-005",
+  "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47203",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:59:21.572303+00:00",
+  "collected_at": "2026-12-31T15:59:21.572303+00:00",
+  "summary": "该论文从语义最小性角度提出上下文概率的精确信息成本度量，为决策制定中的信息价值量化提供理论基础。其核心价值在于建立概率与信息成本之间的精确联系，有助于优化决策过程中的信息获取与利用。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-31T16:00:01.285579+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-010",
+  "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47348",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:59:21.572323+00:00",
+  "collected_at": "2026-12-31T15:59:21.572323+00:00",
+  "summary": "该论文提出 CausalMix 基准，用于评估语言模型与因果发现方法结合的混合因果发现能力。其价值在于为 LLM 辅助因果推断提供标准化评测框架，推动该方向的可复现研究。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T16:00:01.285592+00:00"
+}

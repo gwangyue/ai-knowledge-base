@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261231-019",
+  "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47611",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:59:21.572356+00:00",
+  "collected_at": "2026-12-31T15:59:21.572356+00:00",
+  "summary": "该论文提出“回合起始重置”（Turn-Start Reset）机制，用于在生成被中断后对语言模型内部状态进行机制性控制，通过旁路、抑制或放大特定内部表征来引导后续生成。其价值在于为中断恢复场景下的可控生成提供了可解释的干预手段，有助于提升多轮交互与工具调用等场景的鲁棒性。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-31T16:00:01.285610+00:00"
+}

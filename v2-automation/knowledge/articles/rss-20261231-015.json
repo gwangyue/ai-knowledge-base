@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-015",
+  "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47526",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:59:21.572341+00:00",
+  "collected_at": "2026-12-31T15:59:21.572341+00:00",
+  "summary": "该论文提出 TraceVista，一种通过分层认知压缩来理解和分析智能体轨迹的方法，旨在解决智能体执行过程中产生的长轨迹难以有效解读的问题。其核心价值在于将复杂的智能体行为压缩为可解释的层次化表示，从而提升对智能体决策过程的理解与评估能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T16:00:01.285602+00:00"
+}

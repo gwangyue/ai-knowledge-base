@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261231-012",
+  "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47402",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:59:21.572331+00:00",
+  "collected_at": "2026-12-31T15:59:21.572331+00:00",
+  "summary": "该论文探讨了在 Transformer 架构中应用注意力残差（Attention Residuals）时，以完整 Transformer 块为单位进行残差连接比逐层或局部连接效果更好，为改进残差连接设计提供了实证依据。其价值在于为模型架构优化提供了简单有效的设计指导，有助于提升深层 Transformer 的训练稳定性和性能。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T16:00:01.285596+00:00"
+}

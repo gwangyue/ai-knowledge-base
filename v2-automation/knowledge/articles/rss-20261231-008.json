@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-008",
+  "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47265",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:59:21.572316+00:00",
+  "collected_at": "2026-12-31T15:59:21.572316+00:00",
+  "summary": "该论文提出 Looped-RSI（循环式递归自我改进）框架，探讨将多个自我改进循环整合为统一整体后，其能力增益可超过各组成部分之和。核心价值在于揭示递归自我改进中“整体大于部分之和”的涌现效应，为构建更高效的自主进化 AI 系统提供新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-31T16:00:01.285587+00:00"
+}
