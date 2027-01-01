@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-005",
+  "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49247",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T16:21:53.711593+00:00",
+  "collected_at": "2027-01-01T16:21:53.711593+00:00",
+  "summary": "该论文提出一种面向 AI Agent 的合规原生数据库架构，支持可验证记录、数据擦除与监管审计，以同时满足 EU AI Act、DORA 和 GDPR 的合规要求。其价值在于为 Agent 系统的可追溯性、隐私保护和监管透明性提供系统化技术方案。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2027-01-01T16:22:30.705117+00:00"
+}

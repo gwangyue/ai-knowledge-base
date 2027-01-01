@@ -1,0 +1,20 @@
+{
+  "id": "rss-20270101-007",
+  "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49295",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T16:21:53.711605+00:00",
+  "collected_at": "2027-01-01T16:21:53.711605+00:00",
+  "summary": "该论文研究了科学调查协议对大型语言模型（LLM）智能体评估真菌电模式的影响，发现不同模型对协议的反应存在显著差异。研究通过实验揭示了LLM智能体在科学推理任务中的模型依赖性，为设计更稳健的评估协议提供了实证依据。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T16:22:30.705124+00:00"
+}

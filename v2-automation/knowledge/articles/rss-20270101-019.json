@@ -1,0 +1,20 @@
+{
+  "id": "rss-20270101-019",
+  "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49431",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T16:21:53.711656+00:00",
+  "collected_at": "2027-01-01T16:21:53.711656+00:00",
+  "summary": "该论文提出利用马尔可夫模型量化提示词引起的LLM推理结构不确定性，并以临床抑郁症检测为案例进行研究。其核心价值在于为评估提示工程对推理稳定性的影响提供了一种可量化的分析框架，有助于提升LLM在敏感领域应用中的可靠性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T16:22:30.705154+00:00"
+}

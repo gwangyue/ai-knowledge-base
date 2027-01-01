@@ -1,0 +1,20 @@
+{
+  "id": "rss-20270101-011",
+  "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49335",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T16:21:53.711620+00:00",
+  "collected_at": "2027-01-01T16:21:53.711620+00:00",
+  "summary": "该论文提出 Assayer 框架，针对边缘设备上使用工具的 LLM 智能体，采用“激进编译、保守发布”的策略：在编译阶段积极优化工具调用与执行路径，在发布阶段通过保守验证确保安全与可靠性。其价值在于为资源受限的边缘场景提供兼顾性能与稳健性的智能体部署方案。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T16:22:30.705135+00:00"
+}

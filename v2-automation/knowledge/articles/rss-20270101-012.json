@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-012",
+  "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49351",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T16:21:53.711623+00:00",
+  "collected_at": "2027-01-01T16:21:53.711623+00:00",
+  "summary": "该论文探讨AI评估环境中基准审计器（benchmark auditor）的缺陷定价问题，提出基于期望损失（expected loss）的框架来权衡审计器与简单标记所有缺陷策略的优劣。核心价值在于为评估环境中的缺陷检测提供经济决策视角，帮助设计更高效的审计机制。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T16:22:30.705138+00:00"
+}

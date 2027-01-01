@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-017",
+  "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49412",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T16:21:53.711649+00:00",
+  "collected_at": "2027-01-01T16:21:53.711649+00:00",
+  "summary": "该论文提出了一种面向工程系统的多维度人机协同审计框架，旨在评估和保障人工智能的可信度。框架通过结合人类专家与智能体（agent）的协作，从多个方面对AI系统进行审计，为可信AI在工程系统中的部署提供了方法论支持。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T16:22:30.705149+00:00"
+}
