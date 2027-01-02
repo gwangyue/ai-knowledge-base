@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270102-003",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://news.ycombinator.com/item?id=51147014",
+  "author": "Hacker News (Best)",
+  "published_at": "2027-01-02T15:05:31.681508+00:00",
+  "collected_at": "2027-01-02T15:05:31.681508+00:00",
+  "summary": "该 Hacker News 讨论帖征集避免 AI 供应商锁定的工具与实践，涉及模型抽象层、开源模型、可移植提示与数据格式等。内容为社区经验汇总，对构建可迁移 AI 系统有参考价值，但缺乏系统性深度分析。",
+  "score": 5,
+  "tags": [
+    "llm",
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-02T15:06:18.737438+00:00"
+}
